@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="HappyMinds Center">
+  <title>HappyMinds Center</title>
+  <rect width="32" height="32" rx="7" fill="#11505E"/>
+  <path fill="#FFFFFF" d="M6 5A1 1 0 0 1 7 4H9A1 1 0 0 1 10 5V10A10 10 0 0 1 26 18V27A1 1 0 0 1 25 28H23A1 1 0 0 1 22 27V18A6 6 0 0 0 10 18V27A1 1 0 0 1 9 28H7A1 1 0 0 1 6 27Z"/>
+  <path fill="#F6A723" d="M12 28A4 4 0 0 1 20 28Z"/>
+</svg>
